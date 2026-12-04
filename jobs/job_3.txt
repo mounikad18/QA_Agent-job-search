@@ -1,0 +1,33 @@
+
+Job Title: Senior QA Automation Engineer
+
+Location: Stockholm, Sweden
+
+Experience: 5+ years
+
+About the job
+As a Quality Assurance Engineer reporting to Senior Manager, you'll play a critical role in ensuring the quality and reliability of Nasdaq's trading systems and service releases. You'll work closely with cross-functional project teams to uphold rigorous testing standards that support our global technology platforms.
+
+You'll thrive in this role if you're detail-oriented, analytical, and passionate about delivering high-quality software in a fast-paced, collaborative environment.
+
+Key Responsibilities
+
+Plan, execute, and report on manual and automated test cases across projects and service releases.
+Troubleshoot issues and provide clear recommendations to drive resolution.
+Analyze and evaluate results from automated test runs to identify trends, risks, and areas for improvement.
+Report test progress and outcomes to relevant stakeholders in a clear and timely manner.
+Review requirements, design documents, and test specifications in collaboration with the project team.
+
+Required Qualifications
+
+Bachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience.
+3–5 years of experience in quality assurance or software testing roles.
+Hands-on experience with both manual and automated testing approaches and methodologies.
+Strong analytical skills with the ability to evaluate complex test results and communicate findings clearly.
+Proven ability to collaborate in cross-functional, matrixed environments.
+
+Preferred Qualifications
+
+Experience testing trading or financial technology platforms.
+Familiarity with test automation tools and frameworks (e.g., Selenium, pytest, or similar).
+Exposure to agile development environments and practices.

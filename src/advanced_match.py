@@ -110,15 +110,40 @@ def analyse_job(job_path):
 
     job_text = job_path.read_text(encoding="utf-8")
 
+    # Validate job description
+    if len(job_text.strip()) < 100:
+        print("WARNING: Job description is too short.")
+
+   
     # Extract mandatory and preferred sections
+
+    mandatory_pattern = (
+        r"(?:Mandatory Requirements|Required Requirements|"
+        r"Required Skills and Experience|Required Qualifications|"
+        r"Essential Requirements|What You'll Need|"
+        r"What You Bring)(.*?)(?="
+        r"Preferred Requirements|Preferred Qualifications|"
+        r"Nice to Have|Desirable Skills|"
+        r"Responsibilities|Key Responsibilities|"
+        r"About the Job|About Us|$)"
+    )
+
+    preferred_pattern = (
+        r"(?:Preferred Requirements|Preferred Qualifications|"
+        r"Nice to Have|Desirable Skills|"
+        r"Bonus Qualifications)(.*?)(?="
+        r"Responsibilities|Key Responsibilities|"
+        r"About the Job|About Us|$)"
+    )
+
     mandatory_section = re.search(
-        r"Mandatory Requirements:(.*?)(?:Preferred Requirements:|Responsibilities:|$)",
+        mandatory_pattern,
         job_text,
         re.IGNORECASE | re.DOTALL
     )
 
     preferred_section = re.search(
-        r"Preferred Requirements:(.*?)(?:Responsibilities:|$)",
+        preferred_pattern,
         job_text,
         re.IGNORECASE | re.DOTALL
     )
@@ -133,26 +158,55 @@ def analyse_job(job_path):
         if preferred_section else ""
     )
 
+    
     # Identify skills in each section
     mandatory_skills = [
+        # Test automation
         "Playwright",
+        "Selenium",
+        "Test Automation",
+        "Automation Framework",
+        "Programming",
         "JavaScript",
         "TypeScript",
-        "API Testing",
+        "Java",
+
+        # Testing types
+        "Manual Testing",
         "Functional Testing",
         "Integration Testing",
         "Regression Testing",
+        "API Testing",
+        "End-to-End Testing",
+        "Exploratory Testing",
+
+        # Technical skills
         "CI/CD",
-        "Agile"
+        "Distributed Systems",
+        "Microservices",
+        "SQL",
+
+        # Ways of working
+        "Agile",
+        "Analytical Skills",
+        "Communication",
+        "Cross-functional Collaboration"
     ]
 
     preferred_skills = [
         "Financial Services",
-        "Selenium",
+        "Trading Systems",
+        "Banking",
         "Jenkins",
         "GitHub Actions",
-        "SQL",
-        "AI Testing"
+        "AI-assisted Testing",
+        "AI Test Planning",
+        "Cloud Testing",
+        "Container Platforms",
+        "Security Testing",
+        "Secure Test Data",
+        "Security-critical Testing",
+        "Pytest"
     ]
 
     mandatory_matched, mandatory_missing = analyse_skills(
@@ -207,8 +261,7 @@ def analyse_job(job_path):
         else 50
     )
 
-    
-          # Job title matching
+        # Job title matching
     target_roles = profile.get("target_roles", [])
 
     job_title = ""
@@ -218,8 +271,7 @@ def analyse_job(job_path):
             job_title = line.split(":", 1)[1].strip().lower()
             break
 
-    print("DEBUG - Target roles:", target_roles)
-    print("DEBUG - Job title:", job_title)
+  
 
     title_aliases = {
         "Senior QA Engineer": ["senior qa"],

@@ -1,0 +1,27 @@
+Job Title: Senior QA Automation Engineer
+
+Location: Stockholm, Sweden
+
+Experience: 5+ years
+
+About us
+
+ALLPS is putting together a team of senior consultants for a framework agreement with a major Swedish consumer-facing company in a regulated industry, headquartered in Stockholm. The framework runs from February 2027 for two years, with options to extend up to four years. Assignments are ordered as needed and are mostly onsite or hybrid at the client's office in central Stockholm (Slussen) or in Visby; some assignments can be fully remote. Own test automation strategy and code quality across backend, APIs and customer-facing services.
+
+Key responsiblities 
+
+Build tests at the right levels
+Restructure existing automation and fix flaky tests
+Integrate automation into CI/CD
+Automate security tests and controls.
+Required skills and experience 
+
+ Building and evolving test automation frameworks
+Strong programming for test automation
+CI/CD on container and cloud platforms 
+Testing distributed systems
+Secure test-data handling 
+AI tools in testing.
+Nice to have
+
+ Automated verification of security-critical functionality.

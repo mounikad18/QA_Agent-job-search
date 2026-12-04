@@ -1,0 +1,30 @@
+
+Job Title: Senior QA Automation Engineer
+
+Location: Stockholm, Sweden
+
+Experience: 5+ years
+
+Mandatory Requirements:
+- Strong experience in software testing.
+- Hands-on Playwright automation experience.
+- JavaScript or TypeScript programming.
+- REST API testing.
+- Functional, integration and regression testing.
+- Experience with CI/CD pipelines.
+- Experience working in Agile teams.
+
+Preferred Requirements:
+- Experience in financial services or banking.
+- Knowledge of Selenium.
+- Experience with Jenkins or GitHub Actions.
+- Experience with SQL and database validation.
+- Experience with AI-assisted testing tools.
+
+Responsibilities:
+- Design and execute test strategies.
+- Develop and maintain automated test scripts.
+- Perform API and backend testing.
+- Investigate defects and collaborate with developers.
+- Participate in sprint planning and reviews.
+- Support continuous testing and release validation.
